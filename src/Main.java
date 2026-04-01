@@ -1,15 +1,55 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how GIGA IDE suggests fixing it.
-        System.out.printf("Hello and welcome!");
+        System.out.println("Задание 1");
+        var dog = 8.0;
+        System.out.println(dog);
+        var cat = 3.6;
+        System.out.println(cat);
+        var papers = 763789;
+        System.out.println(papers);
+        System.out.println("Задание 2");
+        dog = dog + 4;
+        System.out.println(dog);
+        cat = cat + 4;
+        System.out.println(cat);
+        papers = papers + 4;
+        System.out.println(papers);
+        System.out.println("Задание 3");
+        dog = dog - 3.5;
+        System.out.println(dog);
+        cat = cat - 1.6;
+        System.out.println(cat);
+        papers = papers - 7639;
+        System.out.println(papers);
+        System.out.println("Задание 4");
+        var friends = 19;
+        System.out.println(friends);
+        friends = friends + 2;
+        System.out.println(friends);
+        friends = friends / 7;
+        System.out.println(friends);
+        System.out.println("Задание 5");
+        var frog = 3.5;
+        System.out.println(frog);
+        frog = frog * 10;
+        System.out.println(frog);
+        frog = frog / 3.5;
+        System.out.println(frog);
+        frog = frog + 4;
+        System.out.println(frog);
+        System.out.println("Задание 6");
+        var firstBoxer = 78.2;
+        var secondBoxer = 82.7;
+        System.out.println("Масса двух боксеров " + (firstBoxer+ secondBoxer) + " кг");
+        System.out.println("Разница между двумя боксерами " + (secondBoxer - firstBoxer) + " кг");
+        System.out.println("Задание 7");
+        System.out.println((secondBoxer % firstBoxer) + " кг");
+        System.out.println("Задание 8");
+        var allHours = 640;
+        var hours = 8;
+        var week = 5;
+        System.out.println("Всего работников в компании — " + allHours / (hours * week) + " человек");
+        var agent = 110;
+        System.out.println("Если в компании работает " + agent + " человек, то всего " + (agent * (hours * week)) + " часов работы может быть поделено между сотрудниками" );
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
-        }
-    }
-}
+    }}
